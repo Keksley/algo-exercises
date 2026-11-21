@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "updated": "2026-11-21",
+  "zapret": {
+    "version": "1.10.4",
+    "sha256": "291af673bd0238506f9548e0e94ca0abf244000f4c9a06960544fb01c5f97b34",
+    "size": 1518649,
+    "files": [
+      "zapret/zapret-1.10.4.zip"
+    ],
+    "extra_urls": []
+  }
+}

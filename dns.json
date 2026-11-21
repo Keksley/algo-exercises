@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "updated": "2026-11-21",
+  "providers": [
+    {
+      "id": "comss",
+      "name": "Comss.one",
+      "doh": "https://dns.comss.one/dns-query",
+      "status": "unknown",
+      "checked": "2026-11-21T10:43:10",
+      "tier": 1,
+      "note": "отдаёт настоящие адреса — из России, скорее всего, не поможет; самый часто упоминаемый; официальная страница comss.one редиректит на comss.ru"
+    },
+    {
+      "id": "zapret-moe",
+      "name": "Zapret DNS (dns.zapret.moe)",
+      "doh": "https://dns.zapret.moe/dns-query",
+      "status": "fail",
+      "checked": "2026-11-21T10:43:10",
+      "tier": 2,
+      "note": "по поисковой выдаче, страницу wiki проверить не удалось"
+    },
+    {
+      "id": "pereval",
+      "name": "Перевал (free)",
+      "doh": "https://free.pereval.top/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:19",
+      "tier": 1,
+      "note": "открытый код (github.com/amak-tech/pereval); сервер в Казахстане; возможна капча при входе в Gemini"
+    },
+    {
+      "id": "geohide-ru",
+      "name": "GeoHide RU",
+      "doh": "https://geohide.ru/dns-query",
+      "status": "fail",
+      "checked": "2026-11-21T10:43:25",
+      "tier": 2,
+      "note": "wifigid.ru"
+    },
+    {
+      "id": "geohide-eu",
+      "name": "GeoHide EU",
+      "doh": "https://eu.geohide.ru/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:27",
+      "tier": 2,
+      "note": "wifigid.ru"
+    },
+    {
+      "id": "geohide-us",
+      "name": "GeoHide US",
+      "doh": "https://us.geohide.ru/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:28",
+      "tier": 2,
+      "note": "wifigid.ru"
+    },
+    {
+      "id": "dns-ai",
+      "name": "DNS-AI",
+      "doh": "https://dns.dns-ai.ru/dns-query",
+      "status": "fail",
+      "checked": "2026-11-21T10:43:30",
+      "tier": 2,
+      "note": "wifigid.ru; владелец неизвестен"
+    },
+    {
+      "id": "dns-ai-cf",
+      "name": "DNS-AI (запасной)",
+      "doh": "https://cf.dns-ai.ru/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:37",
+      "tier": 2,
+      "note": "wifigid.ru; владелец неизвестен"
+    },
+    {
+      "id": "dagami",
+      "name": "Dagami",
+      "doh": "https://dns.dagami.ru/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:40",
+      "tier": 2,
+      "note": "wifigid.ru, trofimovsky.ru; может открывать сайт Gemini, но не приложение"
+    },
+    {
+      "id": "bezmezhau-sync",
+      "name": "Bezmezhau (sync)",
+      "doh": "https://sync.bezmezhau.com/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:47",
+      "tier": 2,
+      "note": "trofimovsky.ru рекомендует для Gemini; владелец неизвестен"
+    },
+    {
+      "id": "bezmezhau",
+      "name": "Bezmezhau",
+      "doh": "https://dns.bezmezhau.com/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:47",
+      "tier": 2,
+      "note": "результаты могут отличаться от sync-адреса"
+    },
+    {
+      "id": "keyoneday",
+      "name": "KeyOneDay",
+      "doh": "https://dns.keyoneday.ru/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:48",
+      "tier": 2,
+      "note": "trofimovsky.ru; запасной: https://keyoneday.ru/dns-query"
+    },
+    {
+      "id": "malw-link",
+      "name": "Malw.link",
+      "doh": "https://dns.malw.link/dns-query",
+      "status": "fail",
+      "checked": "2026-11-21T10:43:50",
+      "tier": 2,
+      "note": "wifigid.ru; владелец неизвестен"
+    },
+    {
+      "id": "astracat",
+      "name": "ASTRACAT",
+      "doh": "https://dns.astracat.ru/dns-query",
+      "status": "fail",
+      "checked": "2026-11-21T10:43:50",
+      "tier": 2,
+      "note": "wifigid.ru; владелец неизвестен"
+    },
+    {
+      "id": "wlrus",
+      "name": "WLRus",
+      "doh": "https://dns.wlrus.cfd/dns-query",
+      "status": "ok",
+      "checked": "2026-11-21T10:43:51",
+      "tier": 2,
+      "note": "wifigid.ru; владелец неизвестен"
+    },
+    {
+      "id": "xbox-dns",
+      "name": "Xbox DNS",
+      "doh": "https://xbox-dns.ru/dns-query",
+      "status": "fail",
+      "checked": "2026-11-21T10:43:52",
+      "tier": 2,
+      "note": "на 2026-11 сайт пишет «временно не работает»; ведёт журналы запросов"
+    }
+  ]
+}
