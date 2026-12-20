@@ -11,5 +11,27 @@
     "extra_urls": [
       "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.zip"
     ]
+  },
+  "apps": {
+    "momhelper": {
+      "version": "0.3.0",
+      "sha256": "d6a66df0227df67337ba72516bded40ac8547869f2e3c328e0959172411b82c3",
+      "size": 12595494,
+      "files": [
+        "app/MomHelper-0.3.0.exe"
+      ],
+      "extra_urls": [],
+      "notes": "Добавлены проверка обновлений и автоматическое обновление программы (с вашего согласия). Все настройки сохраняются."
+    },
+    "nethelper": {
+      "version": "1.1.0",
+      "sha256": "d6b69b78a4549703c7975a68e81e35db3e7055e49811b856e9b5a5fda2f9cd99",
+      "size": 12602835,
+      "files": [
+        "app/NetHelper-1.1.0.exe"
+      ],
+      "extra_urls": [],
+      "notes": "Добавлены проверка обновлений и автоматическое обновление программы (с вашего согласия). Настройки и выбранный браузер сохраняются."
+    }
   }
 }
